@@ -1,0 +1,70 @@
+body {
+    font-family: "Noto Sans", sans-serif;
+    font-weight: 400;
+    color: #414042;
+    background-color: #FAFAF1;
+    margin: 24px;
+}
+
+a {
+    text-decoration: none;
+}
+
+h1 {
+    font-family: "Lora", serif;
+    font-weight: 400;
+}
+
+.landing-page {
+    background-image: url(images/ali-syaaban-CTap4RxmMO0-unsplash-1.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: 10% 23%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 16px;
+}
+
+.logo {
+    font-family: "Lora", serif;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+
+nav a,
+.logo  {
+    color: #FAFAF1;
+}
+
+.landing-heading,
+.landing-footer {
+    color: #FAFAF1;
+}
+
+.thin-line {
+    width: 100%;
+    height: 1px;
+    background-color: #FAFAF1;
+}
+
+.landing-content {
+    height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.main-button {
+    width: 145px;
+    height: 40px;
+    background-color: #FAFAF1;
+    border: none;
+    text-transform: uppercase;
+    cursor: pointer;
+}
