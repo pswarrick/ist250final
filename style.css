@@ -8,6 +8,7 @@ body {
 
 a {
     text-decoration: none;
+    color: #414042;
 }
 
 h1 {
@@ -19,7 +20,7 @@ h1 {
     background-image: url(images/ali-syaaban-CTap4RxmMO0-unsplash-1.jpg);
     background-size: cover;
     background-repeat: no-repeat;
-    background-position: 10% 23%;
+    background-position: 10% 33%;
 }
 
 nav {
@@ -31,13 +32,20 @@ nav {
 .logo {
     font-family: "Lora", serif;
     font-size: 24px;
-    font-weight: 600;
 }
 
 
-nav a,
-.logo  {
+.landing-nav a,
+.light  {
     color: #FAFAF1;
+}
+
+nav a {
+    transition: 0.5s ease;
+}
+
+nav a:hover {
+    transform: scale(1.04) translateY(-4px);
 }
 
 .landing-heading,
@@ -45,7 +53,13 @@ nav a,
     color: #FAFAF1;
 }
 
-.thin-line {
+.divider {
+    width: 100%;
+    height: 1px;
+    background-color: #414042;
+}
+
+.landing-divider {
     width: 100%;
     height: 1px;
     background-color: #FAFAF1;
@@ -60,11 +74,32 @@ nav a,
     text-align: center;
 }
 
-.main-button {
+/* learn more button */
+
+#main-button {
     width: 145px;
     height: 40px;
     background-color: #FAFAF1;
     border: none;
     text-transform: uppercase;
     cursor: pointer;
+    transition: 0.5s ease;
+}
+
+#main-button a {
+    color: #414042;
+}
+
+#main-button:hover {
+    transform: scale(1.04) translateY(-5px);
+    box-shadow: 0 4px 12px #FAFAF1;
+}
+
+footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    padding: 16px;
+    text-align: center;
 }
