@@ -23,6 +23,34 @@
         </nav>
         <div class="divider"></div>
     </header>
+    <section class="contact-section">
+        <h1>Sign Up</h1>
+        <p>Please fill out the form below if you'd like to receive a weekly CSA Box.
+            Full Share members pick up produce at the farm every week. 
+            Half Share members pick up produce at the farm every other week.
+        </p>
+        <a href="how-it-works.html">Click Here to Learn More</a>
+        <div class="contact-form-wrapper">
+            <form class="contact-form" action="#">
+                <label for="firstname">First Name</label>
+                <input type="text" id="firstname" name="firstname" placeholder="Type your first name.." required>
+
+                <label for="lastname">Last Name</label>
+                <input type="text" id="lastname" name="lastname" placeholder="Type your last name.." required> 
+
+                <label for="email">Email</label>
+                <input type="text" id="email" name="email" placeholder="Type your email.." required>
+
+                <label for="share">Share Options</label>
+                <select id="share" name="share" required>
+                <option value="full">Full Share: $850</option>
+                <option value="half">Half Share: $400</option>
+                </select>
+
+                <input type="submit" id="submit" value="Sign Up">
+            </form>
+        </div>
+    </section>
     <footer>
         <span>&copy; Green Agriculture 2026</span>
     </footer>

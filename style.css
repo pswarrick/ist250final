@@ -11,7 +11,8 @@ a {
     color: #414042;
 }
 
-h1 {
+h1,
+h2 {
     font-family: "Lora", serif;
     font-weight: 400;
 }
@@ -46,11 +47,14 @@ nav a {
 
 nav a:hover {
     transform: scale(1.04) translateY(-4px);
+    /* color: #A2A2A2 */
 }
 
 .landing-heading,
 .landing-footer {
     color: #FAFAF1;
+    background-color: transparent;
+    border-top: none;
 }
 
 .divider {
@@ -95,6 +99,76 @@ nav a:hover {
     box-shadow: 0 4px 12px #FAFAF1;
 }
 
+/* contact form styles */
+.contact-section {
+    margin-top: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    max-width: 600px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.contact-section p {
+    text-align: center;
+}
+
+
+.contact-form-wrapper {
+    width: 100%;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+}
+
+label,
+input  {
+    margin-bottom: 8px;
+}
+
+input,
+select {
+    height: 32px;
+}
+
+textarea#message {
+    height: 160px;
+}
+
+input#submit {
+    margin-top: 16px;
+    height: 40px;
+    background-color: #414042;
+    color: #FAFAF1;
+    border: none;
+    cursor: pointer;
+}
+
+/* main content */
+.content-wrapper {
+    height: 100dvh;
+    display: flex;
+    flex-direction: row;
+}
+
+.copy,
+.main-image {
+    width: 50%;
+}
+
+.main-image {
+    padding: 24px;
+}
+
+
+.main-image img {
+    width: 100%;
+}
+
 footer {
     position: fixed;
     left: 0;
@@ -102,4 +176,6 @@ footer {
     width: 100%;
     padding: 16px;
     text-align: center;
+    background-color: #FAFAF1;
+    border-top: 1px solid #414042;
 }
